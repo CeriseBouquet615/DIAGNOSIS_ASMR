@@ -11,7 +11,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="今夜の推しASMR">
 <meta property="og:title" content="今夜の推しASMR｜あなたのASMR推しが見つかる診断">
-<meta property="og:description" content="質問に答えるだけで、270以上のASMRチャンネルからあなたの耳にぴったりの推しを探します。">
+<meta property="og:description" content="質問に答えるだけで、330以上のASMRチャンネルからあなたの耳にぴったりの推しを探します。">
 <meta property="og:url" content="https://cerisebouquet615.github.io/DIAGNOSIS_ASMR/">
 <meta property="og:image" content="https://cerisebouquet615.github.io/DIAGNOSIS_ASMR/ogp.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -169,7 +169,7 @@ details.src td.num{text-align:right;white-space:nowrap}
   <a class="list" href="channels.html#random">☆ 質問なしで、今夜の1人をおまかせで選ぶ <span>→</span></a>
   <a class="list" href="channels.html">☰ 掲載チャンネル一覧をジャンル別に見る <span>→</span></a>
   <details class="src" id="src"><summary>データの調べ方</summary><div id="srcBody"></div></details>
-  <p class="note">データ更新日：2026年11月22日。登録者数などはYouTube Data APIで取得した時点の値です。アクセス解析にGoatCounterを使っています（Cookieは使いません）。作風や機材は動画ごとに変わるので、診断は「最初の1本」を選ぶ目安にどうぞ。</p>
+  <p class="note">データ更新日：2026年12月2日。登録者数などはYouTube Data APIで取得した時点の値です。アクセス解析にGoatCounterを使っています（Cookieは使いません）。作風や機材は動画ごとに変わるので、診断は「最初の1本」を選ぶ目安にどうぞ。</p>
 </div>
 <div class="toast" id="toast">コピーしました</div>
 
@@ -541,7 +541,7 @@ function renderResult(){
   if(m)m.textContent=h<5?'夜ふかしさん、そろそろおやすみ':h<17?'今夜のために、先に選んでおこう':h<21?'おやすみ前の準備に、今夜の1本を':'おやすみまで、あと少し';
   setTimeout(tick,1000-d.getMilliseconds()+5)})();
 document.getElementById('subline').textContent=`質問に答えるたびに、${C.length}のASMRチャンネル（VTuber ${C.filter(c=>c.vt).length}人を含む）から候補を絞り込みます`;
-document.getElementById('srcBody').innerHTML=`<p>YouTube Data APIで取得したデータです（データ更新日：2026年11月22日）。あらかじめ選んだ配信者に加え、「ASMR KU100」「ASMR 耳かき 睡眠導入」など28個の言葉で半年以内の動画を検索し、投稿者を自動で集めました。掲載条件は<b>登録者3万人以上</b>・<b>半年以内に配信あり</b>・<b>直近50本のうちASMRのタイトルが6本以上</b>で、今は${C.length}チャンネル（VTuber ${C.filter(c=>c.vt).length}人）を載せています。</p>
+document.getElementById('srcBody').innerHTML=`<p>YouTube Data APIで取得したデータです（データ更新日：2026年12月2日）。あらかじめ選んだ配信者に加え、「ASMR KU100」「ASMR 耳かき 睡眠導入」など28個の言葉で半年以内の動画を検索し、投稿者を自動で集めました。掲載条件は<b>登録者3万人以上</b>・<b>半年以内に配信あり</b>・<b>直近50本のうちASMRのタイトルが6本以上</b>で、今は${C.length}チャンネル（VTuber ${C.filter(c=>c.vt).length}人）を載せています。</p>
 <p>質問は「20の質問」ゲームと同じ考え方で選んでいます。各チャンネルの特徴（言語、VTuberかどうか、生配信の割合・時間帯・曜日・長さ、動画の長さ、配信頻度、機材、登録者数、最近50本のタイトル・概要欄・タグや再生リスト名に出てくる音の種類など）を数値にし、答えによって候補が最も均等に分かれる質問を毎回計算して出します。候補が十分に絞れたら（または${MAX_Q}問で）結果を出します。声の性別や自動で集めたチャンネルの紹介文は、タイトルなどから推測したものです。チャンネルごとの詳しい情報は<a href="channels.html">掲載チャンネル一覧</a>で見られます。</p>`;
 
 
